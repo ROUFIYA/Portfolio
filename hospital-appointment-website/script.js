@@ -1,47 +1,55 @@
+'use strict';
+
 const menuToggle = document.getElementById('menuToggle');
 const mainNav = document.getElementById('mainNav');
 
-menuToggle.addEventListener('click', () => {
-  const isOpen = mainNav.classList.toggle('open');
-  menuToggle.setAttribute('aria-expanded', String(isOpen));
-  menuToggle.textContent = isOpen ? '×' : '☰';
-});
-
-mainNav.querySelectorAll('a').forEach((link) => {
-  link.addEventListener('click', () => {
-    mainNav.classList.remove('open');
-    menuToggle.setAttribute('aria-expanded', 'false');
-    menuToggle.textContent = '☰';
+if (menuToggle && mainNav) {
+  menuToggle.addEventListener('click', () => {
+    const isOpen = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', String(isOpen));
+    menuToggle.textContent = isOpen ? '×' : '☰';
   });
-});
 
-document.getElementById('year').textContent = new Date().getFullYear();
+  mainNav.querySelectorAll('a').forEach((link) => {
+    link.addEventListener('click', () => {
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded', 'false');
+      menuToggle.textContent = '☰';
+    });
+  });
+}
 
-const dateInput = document.getElementById('appointmentDate');
-const today = new Date();
-const localToday = new Date(today.getTime() - today.getTimezoneOffset() * 60000)
-  .toISOString().split('T')[0];
-dateInput.min = localToday;
+const yearElement = document.getElementById('year');
+if (yearElement) yearElement.textContent = new Date().getFullYear();
 
 const appointmentForm = document.getElementById('appointmentForm');
+const dateInput = document.getElementById('appointmentDate');
 const formMessage = document.getElementById('formMessage');
 
-appointmentForm.addEventListener('submit', (event) => {
-  event.preventDefault();
-  formMessage.textContent = '';
+function getLocalDateString(date) {
+  const localDate = new Date(date.getTime() - date.getTimezoneOffset() * 60000);
+  return localDate.toISOString().split('T')[0];
+}
 
-  if (!appointmentForm.reportValidity()) return;
+const localToday = getLocalDateString(new Date());
+if (dateInput) dateInput.min = localToday;
 
-  const formData = new FormData(appointmentForm);
-  const patientName = String(formData.get('name')).trim();
-  const chosenDate = String(formData.get('date'));
+if (appointmentForm && dateInput && formMessage) {
+  appointmentForm.addEventListener('submit', (event) => {
+    event.preventDefault();
+    formMessage.textContent = '';
 
-  if (chosenDate < localToday) {
-    formMessage.textContent = 'Please choose today or a future date.';
-    return;
-  }
+    if (!appointmentForm.reportValidity()) return;
 
-  formMessage.textContent = `Thanks, ${patientName}. Your demo request has been validated locally. No appointment was booked and no information was sent.`;
-  appointmentForm.reset();
-  dateInput.min = localToday;
-});
+    if (dateInput.value < getLocalDateString(new Date())) {
+      formMessage.textContent = 'Please choose today or a future date.';
+      return;
+    }
+
+    const submittedName = new FormData(appointmentForm).get('name');
+    const name = String(submittedName || '').trim();
+    formMessage.textContent = `Thanks, ${name}. Your demo request was validated locally. No appointment was booked and no data was sent.`;
+    appointmentForm.reset();
+    dateInput.min = getLocalDateString(new Date());
+  });
+}
