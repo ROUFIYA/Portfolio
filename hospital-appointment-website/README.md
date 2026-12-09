@@ -1,22 +1,35 @@
 # CarePoint Hospital — Appointment Website
 
-A responsive hospital website demo built with HTML, CSS, and vanilla JavaScript.
+A responsive hospital website demonstration built with HTML, CSS and vanilla JavaScript.
 
 ## Features
-- Responsive landing page with navigation and hero section
-- Department and doctor cards
-- Appointment request form with required-field validation
-- Mobile navigation menu
-- Contact and footer sections
+
+- Responsive homepage and mobile navigation
+- About and contact sections
+- Hospital department cards
+- Sample doctor profile cards
+- Appointment request form with browser-side validation
+- Confirmation message for the local demo
 
 ## Run locally
-1. Download or clone this repository.
-2. Open `index.html` in a modern browser.
 
-No build tools or dependencies are required.
+1. Download or clone the repository.
+2. Open `index.html` in a modern web browser.
 
-## Important
-This is a **front-end portfolio demo only**. The appointment form validates input in the browser and displays a demo confirmation; it does not send data to a hospital, store patient information, or create a real appointment. Do not enter real medical or personal information.
+No build tools, package installation or dependencies are required.
 
-## Customization
-Replace the sample hospital name, contact details, doctors, and departments with verified information before any real-world use. A production system would need a secure backend, authentication, database, privacy safeguards, and integration with the hospital's scheduling system.
+## Project structure
+
+```
+hospital-appointment-website/
+├── index.html
+├── style.css
+├── script.js
+└── README.md
+```
+
+## Important demo and privacy notice
+
+This is a **front-end portfolio demonstration only**. The appointment form validates the entered values in the browser and displays a demo confirmation. It does not send information to a hospital, store patient information, or create a real appointment. Do not enter real medical or sensitive personal information.
+
+Hospital contact information, doctor names and profiles are illustrative placeholders. Replace them with accurate, verified information before any real-world use. A production appointment system would require a secure backend, authentication, access controls, encrypted data handling and an appropriate privacy review.
