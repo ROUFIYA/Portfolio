@@ -1,0 +1,234 @@
+\documentclass[A4,10pt]{article}
+
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{microtype}
+\usepackage{palatino}
+\input{glyphtounicode}
+
+\addtolength{\oddsidemargin}{-0.8cm}
+\addtolength{\evensidemargin}{-0.8cm}
+\addtolength{\textwidth}{1.6cm}
+\addtolength{\topmargin}{-1.1cm}
+\addtolength{\textheight}{2.1cm}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0cm}
+\setlist[itemize]{itemsep=1pt,topsep=2pt}
+
+\titleformat{\section}
+{\vspace{-5pt}\scshape\raggedright\large}
+{}{0em}{}[\titlerule \vspace{-6pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\CVItem}[1]{\item\small{#1 \vspace{-2pt}}}
+
+\newcommand{\CVSubheading}[4]{
+  \vspace{-2pt}\item
+  \begin{tabular*}{0.97\textwidth}[t]
+  {l@{\extracolsep{\fill}}r}
+    \textbf{#1} & #2 \\
+    \small#3 & \small #4
+  \end{tabular*}\vspace{-6pt}
+}
+
+\newcommand{\CVSubHeadingListStart}
+{\begin{itemize}[leftmargin=0.45cm,label={}]}
+\newcommand{\CVSubHeadingListEnd}{\end{itemize}}
+\newcommand{\CVItemListStart}{\begin{itemize}[leftmargin=0.4cm]}
+\newcommand{\CVItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+%-------------------- HEADER --------------------
+\begin{center}
+    {\Huge \textbf{Roufiya V}} \\[3pt]
+    \small
+    +91 8590384894 \ $|$
+    \href{mailto:roufiyarasheedv@gmail.com}{roufiyarasheedv@gmail.com} \ $|$
+    \href{https://www.linkedin.com/in/roufiyav/}{LinkedIn} \ $|$
+    \href{https://github.com/ROUFIYA}{GitHub}
+\end{center}
+
+%-------------------- PROFILE --------------------
+\section{Professional Summary}
+Computer Science and Engineering graduate with hands-on project experience in
+web development, application development, Python programming, and data analysis.
+Familiar with building responsive user interfaces, developing application
+workflows, working with databases, and troubleshooting software issues.
+Experienced in technical support and freelance AI writing workflows. Interested
+in software development, frontend/backend engineering, and practical AI-enabled
+applications.
+
+%-------------------- EDUCATION --------------------
+\section{Education}
+\CVSubHeadingListStart
+\CVSubheading
+{B.Tech -- Computer Science and Engineering}
+{2021 -- 2024}
+{MES College of Engineering, Kuttipuram}
+{Kerala}
+\CVSubheading
+{Diploma in Engineering -- Computer Engineering}
+{2019 -- 2021}
+{State Board of Technical Education}
+{Kerala}
+\CVSubHeadingListEnd
+
+%-------------------- EXPERIENCE --------------------
+\section{Experience}
+\CVSubHeadingListStart
+
+\CVSubheading
+{Technical Support}
+{Mar 2025 -- Present}
+{Side International Studios Private Limited}
+{Bangalore, Karnataka}
+\CVItemListStart
+\CVItem{Manage customer-reported technical issues through Zendesk, investigating
+software and application problems and following tickets through resolution.}
+\CVItem{Troubleshoot reported issues, document findings and repeatable solutions,
+and escalate complex cases when required.}
+\CVItem{Maintain clear ticket updates and follow structured support workflows to
+provide timely and consistent customer communication.}
+\CVItemListEnd
+
+\CVSubheading
+{AI Writing Contributor -- Freelance}
+{Oct 2026 -- Present}
+{Mercor -- Project Odin (ODIN -- WRITER)}
+{Remote}
+\CVItemListStart
+\CVItem{Work on structured AI writing tasks by following project instructions,
+quality criteria, and submission requirements.}
+\CVItem{Review task requirements and prepare written deliverables in accordance
+with project guidelines.}
+\CVItemListEnd
+
+\CVSubHeadingListEnd
+
+%-------------------- SOFTWARE DEVELOPMENT PROJECTS --------------------
+\section{Software Development Projects}
+\CVSubHeadingListStart
+
+\CVSubheading
+{CarePoint Hospital Website}
+{2026}
+{Personal Project}
+{HTML, CSS, JavaScript}
+\CVItemListStart
+\CVItem{Built a responsive hospital website with navigation, department sections,
+sample doctor profiles, and contact information.}
+\CVItem{Implemented a client-side appointment request form with input validation
+and confirmation feedback; documented its front-end demo limitations.}
+\CVItemListEnd
+
+\CVSubheading
+{Hospital Appointment Booking Application}
+{}
+{Personal/Academic Project}
+{Flutter, Django, Django REST Framework, PostgreSQL}
+\CVItemListStart
+\CVItem{Developed a hospital appointment application concept with a Flutter
+frontend and Django-based backend.}
+\CVItem{Worked with REST API and database components to support appointment-related
+application workflows.}
+\CVItemListEnd
+
+\CVSubheading
+{Carpooling Website}
+{}
+{Full-Stack Project}
+{Web Development, Database}
+\CVItemListStart
+\CVItem{Developed a carpooling website project focused on connecting users and
+organising ride-sharing information.}
+\CVItem{Worked across frontend and backend components to support the core
+application workflow.}
+\CVItemListEnd
+
+\CVSubheading
+{React E-commerce Frontend}
+{}
+{Personal Project}
+{React, JavaScript, HTML, CSS}
+\CVItemListStart
+\CVItem{Built an e-commerce user interface using reusable React components and
+responsive frontend layouts.}
+\CVItemListEnd
+
+\CVSubheading
+{Personal Finance Tracker}
+{}
+{Personal Project}
+{Application Development, SQL}
+\CVItemListStart
+\CVItem{Worked on an application concept for recording and organising personal
+income and expense information.}
+\CVItemListEnd
+
+\CVSubHeadingListEnd
+
+%-------------------- AI AND DATA PROJECTS --------------------
+\section{AI and Data Projects}
+\CVSubHeadingListStart
+
+\CVSubheading
+{Flipkart Product Analysis Using Machine Learning}
+{2023 -- 2024}
+{MES College of Engineering, Kuttipuram}
+{Python, Machine Learning, Data Mining}
+\CVItemListStart
+\CVItem{Cleaned and preprocessed product and customer review data for analysis.}
+\CVItem{Explored sentiment analysis and machine learning approaches to identify
+patterns in product-related reviews.}
+\CVItemListEnd
+
+\CVSubheading
+{Helmet Violation Detection}
+{}
+{Academic Project}
+{Python, Computer Vision}
+\CVItemListStart
+\CVItem{Worked on a Python-based project to identify helmet-rule violations from
+visual input as an application of computer vision.}
+\CVItemListEnd
+
+\CVSubheading
+{AI-Based P\&ID Analysis and MTO Extraction}
+{2026 -- Present}
+{Personal Project -- In Progress}
+{Python, OCR, Computer Vision, RAG, Azure AI}
+\CVItemListStart
+\CVItem{Exploring OCR and computer vision workflows to identify text, tags,
+equipment, valves, and instruments in Piping and Instrumentation Diagrams.}
+\CVItem{Exploring ways to organise extracted information into structured
+Material Take-Off reports and query engineering documents using RAG concepts.}
+\CVItemListEnd
+
+\CVSubHeadingListEnd
+
+%-------------------- TECHNICAL SKILLS --------------------
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.45cm,label={}]
+\small
+\item \textbf{Programming:} Python, JavaScript, SQL
+\item \textbf{Frontend:} HTML, CSS, React, Bootstrap
+\item \textbf{Backend and APIs:} Django, Django REST Framework, REST APIs
+\item \textbf{Mobile Development:} Flutter, Android SDK
+\item \textbf{Databases:} PostgreSQL, MySQL, DBMS Fundamentals
+\item \textbf{AI and Data:} Data Cleaning, Data Preprocessing, Exploratory Data
+Analysis, Machine Learning Fundamentals, Data Mining, OCR, RAG Fundamentals
+\item \textbf{Tools:} Git, GitHub, VS Code, Zendesk, SCadmin
+\item \textbf{Professional Skills:} Troubleshooting, Problem Solving, Technical
+Documentation, Analytical Thinking, Communication
+\end{itemize}
+
+\end{document}
